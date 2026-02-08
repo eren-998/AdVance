@@ -9,15 +9,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-6.2-646CFF?style=for-the-badge&logo=vite)](https://vitejs.dev/)
 
-<img width="1200" height="475" alt="AdVance Banner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 
-**Transform your marketing workflow with AI-powered creativity**
-
-[View in AI Studio](https://ai.studio/apps/drive/1YCLx77R9UrOevRmFM8vhpVuheYlQw7xq) • [Report Bug](../../issues) • [Request Feature](../../issues)
-
-</div>
-
----
 
 ## 📋 Table of Contents
 
@@ -28,10 +20,7 @@
 - [Project Structure](#-project-structure)
 - [Features Deep Dive](#-features-deep-dive)
 - [API Integration](#-api-integration)
-- [Screenshots](#-screenshots)
-- [Roadmap](#-roadmap)
-- [Contributing](#-contributing)
-- [License](#-license)
+
 
 ---
 
@@ -215,15 +204,15 @@ AdVance/
 
 | Feature | AI Model | Purpose |
 |---------|----------|---------|
-| Product Analysis | Gemini 2.0 Flash | Vision + Text analysis |
-| Video Scripts | Gemini 2.0 Flash | Creative writing |
-| Video Generation | Veo 2 | Text-to-video |
-| Poster Generation | Imagen 3 | Text-to-image |
-| Image Editing | Imagen 3 | Image-to-image |
-| Copywriting | Gemini 2.0 Flash | Marketing copy |
-| Mockup Generation | Imagen 3 | Image composition |
-| Landing Pages | Gemini 2.0 Flash | Code generation |
-| Market Research | Gemini 2.0 Flash + Grounding | Web search + analysis |
+| Product Analysis | Gemini 3.0 Flash | Vision + Text analysis |
+| Video Scripts | Gemini 3.0 Flash | Creative writing |
+| Video Generation | Veo 3 | Text-to-video |
+| Poster Generation | Imagen 4 | Text-to-image |
+| Image Editing | Imagen 4 | Image-to-image |
+| Copywriting | Gemini 3.0 Flash | Marketing copy |
+| Mockup Generation | Imagen 4 | Image composition |
+| Landing Pages | Gemini 3.0 Flash | Code generation |
+| Market Research | Gemini 3.0 Flash + Grounding | Web search + analysis |
 
 ---
 
@@ -255,99 +244,3 @@ define: {
 }
 ```
 
----
-
-## 📸 Screenshots
-
-### Welcome Screen
-Beautiful animated welcome screen with gradient effects and smooth transitions.
-
-### Project Studio
-Six powerful AI tools in one unified workspace with real-time generation.
-
-### Dark Mode
-Stunning dark mode with customizable accent colors (Aurora, Blue, Purple, Emerald).
-
-### Asset Library
-Organized view of all your generated marketing assets.
-
----
-
-## 🗺️ Roadmap
-
-### Current Version (v1.0)
-- ✅ Project Studio with 6 AI tools
-- ✅ Market Researcher
-- ✅ Asset Library
-- ✅ Campaign Manager
-- ✅ Theme customization
-
-### Upcoming Features
-- [ ] Collaboration features (team workspaces)
-- [ ] Export to popular design tools (Figma, Canva)
-- [ ] Advanced analytics dashboard
-- [ ] Multi-language support
-- [ ] Template marketplace
-- [ ] API for third-party integrations
-- [ ] Mobile app (React Native)
-- [ ] Batch processing for multiple products
-- [ ] AI-powered A/B testing suggestions
-- [ ] Integration with social media platforms
-
----
-
-## 🤝 Contributing
-
-Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
-
-### How to Contribute
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-### Development Guidelines
-
-- Follow TypeScript best practices
-- Maintain consistent code formatting
-- Write meaningful commit messages
-- Add comments for complex logic
-- Test your changes thoroughly
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-## 🙏 Acknowledgments
-
-- **Google AI Studio** - For providing the Gemini API
-- **React Team** - For the amazing React framework
-- **Vite Team** - For the blazing-fast build tool
-- **Tailwind CSS** - For the utility-first CSS framework
-- **Lucide** - For the beautiful icon set
-
----
-
-## 📞 Contact & Support
-
-- **Issues**: [GitHub Issues](../../issues)
-- **Discussions**: [GitHub Discussions](../../discussions)
-- **Email**: your.email@example.com
-
----
-
-<div align="center">
-
-### ⭐ Star this repo if you find it helpful!
-
-**Built with ❤️ using Google Gemini**
-
-[⬆ Back to Top](#-advance)
-
-</div>
